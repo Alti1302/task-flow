@@ -1,0 +1,9 @@
+/home/alt/Documentos/projects/task-flow/src/main/java/com/example/study/model/TaskEntity.java
+/home/alt/Documentos/projects/task-flow/src/main/java/com/example/study/repository/TaskRepository.java
+/home/alt/Documentos/projects/task-flow/src/main/java/com/example/study/service/TaskService.java
+/home/alt/Documentos/projects/task-flow/src/main/java/com/example/study/dto/TaskRequestDTO.java
+/home/alt/Documentos/projects/task-flow/src/main/java/com/example/study/controller/TaskController.java
+/home/alt/Documentos/projects/task-flow/src/main/java/com/example/study/specification/TaskSpecification.java
+/home/alt/Documentos/projects/task-flow/src/main/java/com/example/study/helper/DateHelper.java
+/home/alt/Documentos/projects/task-flow/src/main/java/com/example/study/StudyApplication.java
+/home/alt/Documentos/projects/task-flow/src/main/java/com/example/study/dto/TaskResponseDTO.java

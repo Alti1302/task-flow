@@ -1,0 +1,25 @@
+### LISTA AS TAREFAS
+
+GET http://localhost:8080/api/tasks
+Accept: application/json
+
+### CRIAR UMA NOVA TAREFA
+
+POST http://localhost:8080/api/tasks
+Content-Type: application/json
+
+{
+  "title": "Tarefa 3",
+  "description": "Tarefa teste 3",
+    "status": "Concluido"
+}
+
+### ATUALIZAR UMA TAREFA EXISTENTE
+
+PUT http://localhost:8080/api/tasks/1
+Content-Type: application/json
+
+{
+  "title": "Tarefa 1",
+  "description": "Tarefa teste 1"
+}
